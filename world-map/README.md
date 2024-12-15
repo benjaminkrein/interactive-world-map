@@ -2,6 +2,14 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.4.
 
+## Student ID 
+
+011923730
+
+## Angular Version
+
+version 19.0.4
+
 ## Development server
 
 To start a local development server, run:
