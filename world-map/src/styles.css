@@ -1,1 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
+* { 
+    margin: auto;
+    background-color: rgb(100, 200, 250);
+    font-family: 'Courier New', Courier, monospace;
+}
