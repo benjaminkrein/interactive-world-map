@@ -3,26 +3,11 @@
     padding: 10px;
 }
 
-image {
-    width: 100%;
-    height: 100%; 
+/* World Map */
+.worldmap-column{
+    float: left;
+    width: 80%;
 }
-
-/* .worldmap-container{
-} */
-
-.countrydata-container{
-    position: fixed;
-    top: 50px;
-    right: 30px;
-    
-}
-
-table, caption, th, td {
-    border: 1px solid;
-    padding: 5px;
-    background-color: whitesmoke;
-    }
 
 path{
     fill: rgb(235, 235, 198);
@@ -32,4 +17,21 @@ path{
 path:hover{
     fill: rgb(153, 221, 153);
     filter: drop-shadow(1px 1px 1px black);
+}
+
+/* Country Data */
+.countrydata-column{
+    float: right;
+    width: 20%;
+    display: table;
+}
+
+table{
+    margin-right: 10px;
+}
+
+table, caption, th, td {
+    border: 1px solid;
+    padding: 5px;
+    background-color: whitesmoke;
 }
