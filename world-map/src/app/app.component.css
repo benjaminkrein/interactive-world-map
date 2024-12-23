@@ -2,36 +2,3 @@
     text-align: center;
     padding: 10px;
 }
-
-/* World Map */
-.worldmap-column{
-    float: left;
-    width: 80%;
-}
-
-path{
-    fill: rgb(235, 235, 198);
-    filter: drop-shadow(0 0 .5px black);
-}
-
-path:hover{
-    fill: rgb(153, 221, 153);
-    filter: drop-shadow(1px 1px 1px black);
-}
-
-/* Country Data */
-.countrydata-column{
-    float: right;
-    width: 20%;
-    display: table;
-}
-
-table{
-    margin-right: 10px;
-}
-
-table, caption, th, td {
-    border: 1px solid;
-    padding: 5px;
-    background-color: whitesmoke;
-}

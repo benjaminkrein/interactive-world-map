@@ -1,0 +1,16 @@
+/* Country Data */
+.countrydata-column{
+    float: right;
+    width: 20%;
+    display: table;
+}
+
+table{
+    margin-right: 10px;
+}
+
+table, caption, th, td {
+    border: 1px solid;
+    padding: 5px;
+    background-color: whitesmoke;
+}
