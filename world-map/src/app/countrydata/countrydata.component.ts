@@ -1,11 +1,17 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import { WorldbankapiService } from '../worldbankapi.service';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-countrydata',
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './countrydata.component.html',
   styleUrl: './countrydata.component.css'
 })
-export class CountrydataComponent {
+
+export class CountrydataComponent{
+  @Input() countryData: any;
+
+  constructor(private worldbankapiService: WorldbankapiService){}
 
 }

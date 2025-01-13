@@ -1,16 +1,25 @@
 /* Country Data */
 .countrydata-column{
-    float: right;
-    width: 20%;
-    display: table;
+    float: left;
+    width: 19%;
+    margin-top: 10px;
 }
 
-table{
-    margin-right: 10px;
-}
-
-table, caption, th, td {
+table, caption, tr, td {
     border: 1px solid;
     padding: 5px;
     background-color: whitesmoke;
+}
+
+caption {
+    font-weight: bold;
+}
+
+td:first-child {
+    width: 100px;
+    font-weight: bold;
+}
+
+td { 
+    width: 140px;
 }

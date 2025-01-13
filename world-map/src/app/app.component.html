@@ -1,11 +1,4 @@
-<h1 class="header">{{title}}</h1>
-<br>
-
-<!-- World Map -->
-<app-worldmap></app-worldmap>
-
-<!-- Country Data Table -->
-<app-countrydata></app-countrydata>
-
-
-<router-outlet />
+<div>
+    <app-worldmap (resultEmitter)="mapClick($event)"></app-worldmap>
+    <app-countrydata [countryData]="countryData"></app-countrydata>
+</div>
