@@ -1,0 +1,31 @@
+/* World Map */
+
+.header {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 2px solid black;
+}
+
+p {
+    margin-top: 10px;
+}
+
+.worldmap-column{
+    float: left;
+    width: 80%;
+    border-right: 2px solid black;
+}
+
+path{
+    fill: rgb(235, 235, 198);
+    filter: drop-shadow(0 0 .5px black);
+}
+
+path:hover{
+    fill: rgb(153, 221, 153);
+    filter: drop-shadow(1px 1px 1px black);
+}
+
+svg {
+    margin: 5px;
+}
